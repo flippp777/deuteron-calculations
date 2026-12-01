@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editors / OS
+.vs/
+.vscode/
+.nosync
+.DS_Store
+
+# matrix elements are not distributed
+matrix_elements/*
+!matrix_elements/README.md
+
+# third-party comparison data
+comparative_wave_functions/
+H2_Rrms_predictions*
+*.meho
+*.evp
+*.ann
